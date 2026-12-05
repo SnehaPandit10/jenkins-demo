@@ -15,20 +15,20 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building the application...'
-                bat 'echo "Build step running"'
-                bat 'ls -la'
+                sh 'echo "Build step running"'
+                sh 'ls -la'
             }
         }
         stage('Test') {
             steps {
                 echo 'Running tests...'
-                bat 'echo "All tests passed"'
+                sh 'echo "All tests passed"'
             }
         }
         stage('Deploy') {
             steps {
                 echo 'Deploying the application...'
-                bat 'echo "Deployed successfully"'
+                sh 'echo "Deployed successfully"'
             }
         }
     }
